@@ -1,3 +1,7 @@
 node_modules/
 config.env
 .env
+allure-results/
+allure-report/
+test-results/
+tests/e2e/**/.e2e-server-state.json

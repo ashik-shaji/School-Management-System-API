@@ -18,6 +18,9 @@
     "xss-clean": "^0.1.4"
   },
   "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "allure-commandline": "^2.42.1",
+    "allure-playwright": "^3.10.0",
     "eslint": "^8.54.0",
     "eslint-config-airbnb": "^19.0.4",
     "eslint-config-prettier": "^9.0.0",
@@ -26,6 +29,7 @@
     "eslint-plugin-node": "^11.1.0",
     "eslint-plugin-prettier": "^5.0.1",
     "eslint-plugin-react": "^7.33.2",
+    "mongodb-memory-server": "^11.2.0",
     "prettier": "^3.1.0"
   },
   "name": "school-mangement-system",
@@ -33,7 +37,10 @@
   "main": "app.js",
   "scripts": {
     "start": "nodemon server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "npm run test:e2e:admins",
+    "test:e2e:admins": "playwright test --config=playwright.config.js",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report"
   },
   "keywords": [
     "node.js",
