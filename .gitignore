@@ -1,3 +1,8 @@
 node_modules/
 config.env
 .env
+allure-report/
+allure-results/
+test-results/
+docs/*.xlsx
+~$*.xlsx
