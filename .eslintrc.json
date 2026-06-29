@@ -42,5 +42,16 @@
         "devDependencies": true
       }
     ]
-  }
+  },
+  "overrides": [
+    {
+      "files": ["playwright.config.js", "tests/e2e/**/*.js"],
+      "rules": {
+        "no-empty-pattern": "off",
+        "node/no-unpublished-require": "off",
+        "node/no-unsupported-features/es-syntax": "off",
+        "prefer-object-spread": "off"
+      }
+    }
+  ]
 }
